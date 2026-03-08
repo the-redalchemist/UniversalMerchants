@@ -1,0 +1,18 @@
+target/
+*.jar
+
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+.DS_Store
+Thumbs.db
+
+Server 1.21/
+
+*.log
+*.log.gz
+crash-reports/
+

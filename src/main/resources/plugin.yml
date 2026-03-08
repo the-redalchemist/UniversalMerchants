@@ -1,0 +1,16 @@
+name: UniversalMerchants
+version: ${project.version}
+main: ch.wyss.universalmerchants.UniversalMerchants
+api-version: '1.21'
+authors: [ Julien Wyss ]
+description: A plugin to add custom merchants to your server
+
+commands:
+  universalmerchants:
+    description: 'Spawn a custom merchant'
+    aliases: [um]
+    usage: '/universalmerchants'
+  universalmerchants-reload:
+    description: 'Reload the config of UniversalMerchants'
+    aliases: [umreload]
+    usage: '/universalmerchants-reload'

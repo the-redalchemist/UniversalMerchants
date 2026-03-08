@@ -1,0 +1,58 @@
+presets:
+  basic:
+    # Liste von Trades (jedes Trade-Objekt entspricht einem Merchant-Recipe)
+    - 1:
+        - result:
+          material: DIAMOND
+          amount: 10
+        - item1:
+          material: EMERALD
+          amount: 5
+        - item2:
+          material: GOLD_INGOT
+          amount: 2
+    - 2:
+        - result:
+          material: DIAMOND_BLOCK
+          amount: 10
+        - item1:
+          material: EMERALD
+          amount: 50
+
+  food:
+    - 1:
+        - result:
+          material: DIAMOND_BLOCK
+          amount: 10
+        - item1:
+          material: EMERALD_BLOCK
+          amount: 5
+        - item2:
+          material: CUSTOM
+          amount: 2
+          name: "§6Elytra Voucher"
+          lore: "§7Use this as a ingredient to trade for an Elytra"
+          securityId: "this-should-be-unique-but-can-be-any-string"
+    - 2:
+        - result:
+          material: CUSTOM
+          amount: 2
+          name: "§6Elytra Voucher"
+          lore: "§7Use this as a ingredient to trade for an Elytra"
+          securityId: "this-should-be-unique-but-can-be-any-string"
+        - item1:
+          material: EMERALD_BLOCK
+          amount: 5
+        - item2:
+          material: DIAMOND_BLOCK
+          amount: 10
+
+
+oneTimeSpawn:
+  date: "21-10-2025"
+  time: "15:14"
+  location:
+    world: world
+    x: -59
+    y: 97
+    z: 96
